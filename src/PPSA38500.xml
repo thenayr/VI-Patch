@@ -129,6 +129,14 @@
       <Line Type="bytes" Address="0x04fbd320" Value="e97bd03a0490" />
     </PatchList>
   </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="First person FOV (VR 70)" Note="For the PSVR2 headset (ps5-mvfg VR). First person only. On foot: camera FOV x1.296, so 54 becomes 70 degrees vertical; aiming down sights still zooms. In any vehicle: at least 74.3, blended in smoothly as you get in. Shown at true size in the headset, the same pixels cover fewer degrees: sharper distant detail in a smaller window. The same code as First person FOV (Apex 100) with its two numbers changed: enable one of the two. Use with the First person patch." Author="nayr" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x0936a300" Value="4883ec08e837ceb0f74883c408488b05e4dc85054885c0746a83b898000000027561b809eda53fc5f96ec0c5fa59058dc68b04c5fa100d95c68b04b8cdcc4c3ec5f96ed0c5f25ccab84fec443fc5f96ed0c5f259cac5e857d2c5f25fcab80000803fc5f96ed0c5f25dcab820869442c5f96ed0c5f259cac5fa5fc1c5fa11053dc68b04c3" />
+      <Line Type="bytes" Address="0x0936a3a0" Value="48893d51dc8505554889e54157e9742fc5fb" />
+      <Line Type="bytes" Address="0x04b26d54" Value="e8a7358404" />
+      <Line Type="bytes" Address="0x04fbd320" Value="e97bd03a0490" />
+    </PatchList>
+  </Metadata>
   <Metadata Title="Grand Theft Auto VI" Name="Prone (double-tap Circle)" Note="Unlocks the prone stance the game has built in but no button for. Stand still and double-tap Circle to lie down (from standing or crouched); double-tap again to get up. A single tap or moving the left stick while prone brings you up into a crouch." Author="nayr" PatchVer="1.1" AppVer="01.002.001" AppElf="eboot.bin">
     <PatchList>
       <Line Type="bytes" Address="0x0936be60" Value="50515256b30131f6488d15c1770f05b9040000000b72304881c2c0050000ffc975f283e6200fb60568c1850540883561c1850585f6743985c075358b056fd7820589c12b0d47c18505890541c1850581f9900100007719b3008d88bc020000890d23c185052d10270000890520c1850584db74228b050ec185052b0530d782057e143dbc020000770d5e5a595848c704243e45f600c35e5a595884db74054183ff02c34885e4c3" />
