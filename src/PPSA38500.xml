@@ -182,4 +182,22 @@
       <Line Type="bytes" Address="0x03cec232" Value="c5f857c090" />
     </PatchList>
   </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Low Volumetrics" Note="Volumetric fog, clouds and light shafts at their lowest raymarch and lighting quality: GPU headroom for VR (coarser fog and clouds). Applies at game start." Author="nayr (HSgod's low_volumetric)" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x043741b9" Value="31c090909090" />
+      <Line Type="bytes" Address="0x043741c5" Value="31c090909090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="No RT Shadows" Note="Turns off ray-traced dynamic and LOD-light shadows and uses the fast soft-shadow filter: GPU headroom for VR (no RT shadows from cars, people and lamps; harder shadow edges). Applies at game start." Author="nayr (HSgod's low_shadows level 3 without the smaller sun map)" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x045bc678" Value="b10090909090" />
+      <Line Type="bytes" Address="0x0332e07d" Value="b10090909090" />
+      <Line Type="bytes" Address="0x04374350" Value="31c090909090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Low BVH" Note="The ray-tracing geometry tree at its lowest quality: less CPU and GPU ray-tracing work (coarser RT reflections and shadows). Applies at game start." Author="nayr (HSgod's low_bvh)" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x0437444f" Value="31c090909090" />
+    </PatchList>
+  </Metadata>
 </Patch>
